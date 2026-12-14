@@ -2,9 +2,15 @@
 
 **Full-stack developer at CodeBit** · Franca, Brazil
 
-I build Vue and React interfaces and the NestJS services that process records in the background. I earned my bachelor’s degree in Computer Science from Uni-FACEF in 2026. Away from the keyboard, I play guitar and bass.
+<img align="right" width="96" src="https://media1.tenor.com/m/G5G9H5h-sUsAAAAC/scott-pilgrim-scot-pilgrim-vs-the-world.gif" alt="Scott Pilgrim playing bass">
 
-[LinkedIn](https://www.linkedin.com/in/matheus-pasti-7278b6253/)
+I build dynamic, scalable applications for all kinds of problems. I love learning, and I’m happy to take on whatever comes my way, whether that means picking up a new stack or getting to know a new field.
+
+I earned my bachelor’s degree in Computer Science from Uni-FACEF in 2026. Away from the keyboard, I play guitar and bass.
+
+<br clear="right">
+
+[![Matheus Pasti on LinkedIn](https://img.shields.io/badge/LinkedIn-Matheus%20Pasti-1B2A36?style=for-the-badge&labelColor=0A66C2)](https://www.linkedin.com/in/matheus-pasti-7278b6253/)
 
 [AWS certifications](#aws-certifications) · [My toolbox](#my-toolbox) · [Coding activity](#coding-activity) · [Featured projects](#featured-projects)
 
