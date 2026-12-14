@@ -1,56 +1,123 @@
-## Olá, eu sou o Matheus 🖐
-👨‍💻 Atualmente trabalho como Desenvolvedor FullStack de Nível 2 na (ꓭ/ CodeBit (10/12/2024 - Atualmente)
- 
-- Atuei como Estagiário em Desenvolvimento FullStack pela (ꓭ/ CodeBit (27/05/2024 - 10/12/2024)
-- Já atuei como Estagiário em Desenvolvimento Front-End pela OrgSystem Software (01/06/2023 - 24/05/2024)  
-## Formação:
-- Técnico em Desenvolvimento de Sistemas, ETEC Dr. Julio Cardoso (2020-2022)
-- Bacharel em Ciência da Computação, UNI-FACEF (2023-2026)
-### Contato
-[![Blog](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pastimatheus/)
-[![Blog](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-pasti-7278b6253/)
-[![wakatime](https://wakatime.com/badge/user/018e1a1d-df1d-4233-8782-8c4217950414.svg)](https://wakatime.com/@018e1a1d-df1d-4233-8782-8c4217950414)
-<br></br>
+<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="36" alt=""> Hey, I’m Matheus Pasti.</h1>
 
-## Tecnologias que trabalho:
+Full-stack developer at CodeBit · Franca, Brazil
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![AdonisJS](https://img.shields.io/badge/adonisjs-%23220052.svg?style=for-the-badge&logo=adonisjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
-![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Saas](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+I work across the TypeScript stack, from Vue and React screens to NestJS services that process records in the background. I earned my bachelor’s degree in Computer Science from Uni-FACEF in 2026. Away from the keyboard, I play guitar and bass.
 
-## O que tenho interesse em aprender
-![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
-![Nuxtjs](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxtdotjs&logoColor=#00DC82)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Threejs](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
+LinkedIn · My AWS Developer Associate study notes
 
-## Projetos em destaque
-  
-</div>
+AWS certifications
+
+<p>
+  <a href="https://www.credly.com/badges/a439b7a7-ba0e-4410-9d2f-2808d62d0791/public_url">
+    <img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="138" alt="AWS Certified Developer – Associate">
+  </a>
+  <a href="https://www.credly.com/badges/f83af6cd-39f6-4a0e-b7ac-5e61c52aeada/public_url">
+    <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="138" alt="AWS Certified Cloud Practitioner">
+  </a>
+</p>
+
+My toolbox
+
+Area
+
+Technologies
+
+Languages
+
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1B2A36?style=flat-square&amp;logo=typescript&amp;logoColor=65B5FF"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1B2A36?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"> <img alt="SQL" src="https://img.shields.io/badge/SQL-1B2A36?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-1B2A36?style=flat-square&amp;logo=python&amp;logoColor=FFD05C"> <img alt="Java" src="https://img.shields.io/badge/Java-1B2A36?style=flat-square&amp;logo=openjdk&amp;logoColor=FFB36B"> <img alt="C#" src="https://img.shields.io/badge/C%23-1B2A36?style=flat-square"> <img alt="Lua" src="https://img.shields.io/badge/Lua-1B2A36?style=flat-square&amp;logo=lua&amp;logoColor=9DAEFF">
+
+Web & mobile
+
+<img alt="React" src="https://img.shields.io/badge/React-1B2A36?style=flat-square&amp;logo=react&amp;logoColor=61DAFB"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-1B2A36?style=flat-square&amp;logo=nextdotjs&amp;logoColor=FFFFFF"> <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-1B2A36?style=flat-square&amp;logo=vuedotjs&amp;logoColor=42D392"> <img alt="React Native" src="https://img.shields.io/badge/React%20Native-1B2A36?style=flat-square&amp;logo=react&amp;logoColor=61DAFB">
+
+Backend
+
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-1B2A36?style=flat-square&amp;logo=nodedotjs&amp;logoColor=90CC72"> <img alt="NestJS" src="https://img.shields.io/badge/NestJS-1B2A36?style=flat-square&amp;logo=nestjs&amp;logoColor=FF638C"> <img alt="AdonisJS" src="https://img.shields.io/badge/AdonisJS-1B2A36?style=flat-square&amp;logo=adonisjs&amp;logoColor=BBAAFF">
+
+Markup & styling
+
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-1B2A36?style=flat-square&amp;logo=html5&amp;logoColor=FF845F"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1B2A36?style=flat-square"> <img alt="Sass" src="https://img.shields.io/badge/Sass-1B2A36?style=flat-square&amp;logo=sass&amp;logoColor=EB8EBC"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-1B2A36?style=flat-square&amp;logo=tailwindcss&amp;logoColor=55D3F2"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-1B2A36?style=flat-square&amp;logo=bootstrap&amp;logoColor=B99AFF"> <img alt="styled-components" src="https://img.shields.io/badge/styled--components-1B2A36?style=flat-square&amp;logo=styledcomponents&amp;logoColor=F7A5C3">
+
+Databases & caching
+
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-1B2A36?style=flat-square&amp;logo=mysql&amp;logoColor=75C4E8"> <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-1B2A36?style=flat-square&amp;logo=mariadb&amp;logoColor=EAC59E"> <img alt="Redis" src="https://img.shields.io/badge/Redis-1B2A36?style=flat-square&amp;logo=redis&amp;logoColor=FF766F">
+
+Cloud & containers
+
+<img alt="AWS" src="https://img.shields.io/badge/AWS-1B2A36?style=flat-square"> <img alt="Docker" src="https://img.shields.io/badge/Docker-1B2A36?style=flat-square&amp;logo=docker&amp;logoColor=60C5FF">
+
+Development tools
+
+<img alt="Vite" src="https://img.shields.io/badge/Vite-1B2A36?style=flat-square&amp;logo=vite&amp;logoColor=BBA2FF"> <img alt="Jest" src="https://img.shields.io/badge/Jest-1B2A36?style=flat-square&amp;logo=jest&amp;logoColor=FB929F"> <img alt="Yarn" src="https://img.shields.io/badge/Yarn-1B2A36?style=flat-square&amp;logo=yarn&amp;logoColor=73CFEB"> <img alt="Unity" src="https://img.shields.io/badge/Unity-1B2A36?style=flat-square&amp;logo=unity&amp;logoColor=F2F4F8">
+
+Coding activity
+
+<p>
+  <a href="https://github.com/MPasti?tab=overview"><img width="405" align="top" src="https://github-readme-stats.vercel.app/api?username=MPasti&amp;show_icons=true&amp;hide_rank=true&amp;card_width=495&amp;custom_title=GitHub%20activity&amp;icon_color=70E1CF&amp;bg_color=101820&amp;border_color=304658&amp;title_color=70E1CF&amp;text_color=E6EDF3&amp;border_radius=12" alt="GitHub activity for Matheus Pasti, including commits, pull requests, issues and stars"></a>
+  <a href="https://wakatime.com/@MPasti"><img width="405" align="top" src="https://github-readme-stats.vercel.app/api/wakatime?username=MPasti&amp;langs_count=5&amp;display_format=time&amp;custom_title=WakaTime%20%C2%B7%20Hours%20by%20language&amp;bg_color=101820&amp;border_color=304658&amp;title_color=70E1CF&amp;text_color=E6EDF3&amp;border_radius=12" alt="My five most-used languages on WakaTime, ranked by tracked hours"></a>
+</p>
+
+Total coding time   <a href="https://wakatime.com/@MPasti"><img align="center" src="https://wakatime.com/badge/user/018e1a1d-df1d-4233-8782-8c4217950414.svg?style=flat-square" alt="All-time hours tracked by WakaTime"></a>
+
+<details>
+<summary>Which languages make up my public repositories?</summary>
+<p>GitHub measures the amount of code in each language. WakaTime measures the hours I spend writing it.</p>
+<a href="https://github.com/MPasti?tab=repositories"><img width="405" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MPasti&amp;layout=compact&amp;langs_count=6&amp;card_width=400&amp;custom_title=Languages%20in%20my%20public%20repositories&amp;bg_color=101820&amp;border_color=304658&amp;title_color=70E1CF&amp;text_color=E6EDF3&amp;border_radius=12" alt="Languages in my public repositories by share of code"></a>
+</details>
+
+Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/MPasti/instituto-joao-de-barro">Instituto João de Barro</a>
+      </h3>
+      <a href="https://github.com/MPasti/instituto-joao-de-barro">
+        <img src="https://raw.githubusercontent.com/MPasti/instituto-joao-de-barro/main/src/assets/images/institute/casa-3.png" alt="A group gathered outside a house supported by the institute" width="85%">
+      </a>
+      <p>A website for a Franca nonprofit that helps families build and improve their homes. Visitors can find ways to help, and the team can track home visits and construction projects.</p>
+      <p>
+        <code>React</code>
+        <code>TypeScript</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/MPasti/Traume-Game-TCC">Träume</a>
+      </h3>
+      <a href="https://pastima.itch.io/trume-game-tcc">
+        <img src="https://img.itch.zone/aW1hZ2UvMTc4NzcxOS8xMDUwNTcyMC5wbmc=/original/BosBWR.png" alt="A character exploring a village street in Träume" width="100%">
+      </a>
+      <p>A story-driven game drawing on mythology and psychoanalysis. I built it in Unity for my Systems Development capstone.</p>
+      <p>
+        <code>Unity</code>
+        <code>C#</code> · <a href="https://pastima.itch.io/trume-game-tcc">Game on itch.io ↗</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/MPasti/digital-wardobre">Digital Wardrobe</a>
+      </h3>
+      <p>Photograph clothes and put outfits together on your phone, even offline. The app keeps photos and outfits on the device so you can sync them with Supabase when you’re back online.</p>
+      <p>
+        <code>React Native</code>
+        <code>SQLite</code>
+        <code>Supabase</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/MPasti/sleep-detector">Sleep Detector</a>
+      </h3>
+      <p>A computer vision experiment that watches for prolonged eye closure on a webcam and sounds an alert. It uses OpenCV’s Haar cascades to locate the face and eyes.</p>
+      <p>
+        <code>Python</code>
+        <code>OpenCV</code>
+      </p>
+    </td>
+  </tr>
+</table>
